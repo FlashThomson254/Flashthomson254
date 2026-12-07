@@ -1,16 +1,20 @@
-## Hi there 👋
+# Thomas Nyambega Ondieki (Flash Thomson)
 
-<!--
-**FlashThomson254/Flashthomson254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I am a final-year Medical Laboratory Science student who loves coding and building websites for fun.
 
-Here are some ideas to get you started:
+## About Me
+* **Origin:** Born and raised in Kisii County, Kenya.
+* **Current Location:** Busia County, Kenya.
+* **The Alias:** I earned the nickname **"Flash Thomson"** back in primary school and have proudly used it ever since.
+* **Hobby & Passion:** Outside of the medical lab, I enjoy coding and building websites as a creative hobby.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+* **University:** Currently in my final year pursuing a **BSc in Medical Laboratory Science** at **Alupe University** (Busia County).
+* **High School:** **Maranda High School** (Siaya County).
+* **Primary School:** **Nyakoe Highway Primary School** (Kisii County) — *where the name Flash Thomson was born!*
+
+## Connect With Me
+* [LinkedIn Profile](www.linkedin.com/in/thomas-nyambega-ondieki-mls)
+* [FlashType App](https://flashtype-kohl.vercel.app/)
+* [X- Profile](https://x.com/Flashthomson_)
+
