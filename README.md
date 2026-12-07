@@ -14,7 +14,7 @@ Welcome to my GitHub profile! I am a final-year Medical Laboratory Science stude
 * **Primary School:** **Nyakoe Highway Primary School** (Kisii County) — *where the name Flash Thomson was born!*
 
 ## Connect With Me
-* [LinkedIn Profile](www.linkedin.com/in/thomas-nyambega-ondieki-mls)
+* [LinkedIn Profile](https://www.linkedin.com/in/thomas-nyambega-ondieki-mls)
 * [FlashType App](https://flashtype-kohl.vercel.app/)
 * [X- Profile](https://x.com/Flashthomson_)
 
